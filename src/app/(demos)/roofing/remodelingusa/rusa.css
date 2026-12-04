@@ -1,0 +1,16 @@
+/* Remodeling USA concept: his site's blue, Barlow Condensed headings and hero photo on top of the shared trade styles. */
+.rusa{--blue:#0053A5;--serif:var(--font-barlow),"Arial Narrow",Arial,sans-serif}
+.rusa h1,.rusa h2{font-family:var(--serif);font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+.rusa h1{font-size:clamp(40px,5vw,60px);line-height:1}
+.rusa h2{font-size:clamp(28px,3vw,38px);line-height:1.05}
+.rusa .form h2{font-size:28px}
+.rusa .hero.dark{background:linear-gradient(180deg,rgba(8,23,51,.86),rgba(8,23,51,.95)),url(/roofing/remodelingusa/img/hero-roofing.webp) center/cover}
+
+.paths{display:grid;gap:var(--s-4);margin-top:var(--s-6)}
+@media (min-width:640px){.paths{grid-template-columns:1fr 1fr}}
+.path{display:flex;flex-direction:column;gap:var(--s-3);padding:var(--s-5);border:1px solid rgba(255,255,255,.22);border-radius:8px;background:rgba(255,255,255,.06);color:var(--white);text-decoration:none}
+.path:hover{background:rgba(255,255,255,.12)}
+.rusa .path h2{font-size:24px;margin:0;color:var(--white)}
+.path p{color:var(--on-navy)}
+.path .btn{margin-top:auto;align-self:flex-start}
+.btn-blue{background:var(--blue);color:#fff}
